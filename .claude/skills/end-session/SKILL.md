@@ -3,7 +3,7 @@ name: end-session
 description: Close a working session. Summarise what was done, add dated notes to the stories worked on, check whether any docs need updating, and offer a commit. Use when the owner says "end session", "wrap up", "close out" or "we're done for today".
 ---
 
-> AI Business OS (solo), created by Nick Miller, Nick Miller Marketing.
+> AI Business OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
 
 # End session
 

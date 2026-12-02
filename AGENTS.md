@@ -1,6 +1,6 @@
 # AGENTS.md
 
-> AI Business OS (solo), created by Nick Miller, Nick Miller Marketing. MIT licence: keep this line and the copyright notice in LICENSE.
+> AI Business OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com). MIT licence: keep this line and the copyright notice in LICENSE.
 
 Shared instructions for every AI agent that works in this folder. Claude Code reads it through `CLAUDE.md`. Any other agent you connect later (see `docs/connecting-other-agents.md`) follows it too. Each domain folder has its own `AGENTS.md` that adds to this one and never overrides it.
 

@@ -3,7 +3,7 @@ name: archive-domain
 description: Archive a domain that is no longer active. Marks the domain archived on the board, archives its open epics and stories, and moves its folder to domains/_archive/. Deletes nothing, so the history stays searchable. Use when the owner says "archive this domain", "close down a domain", "we've stopped this brand or product line" or "this work has ended".
 ---
 
-> AI Business OS (solo), created by Nick Miller, Nick Miller Marketing.
+> AI Business OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
 
 # Archive domain
 

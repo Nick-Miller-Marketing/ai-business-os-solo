@@ -1,6 +1,6 @@
 # Connecting other agents
 
-> AI Business OS (solo), created by Nick Miller, Nick Miller Marketing.
+> AI Business OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
 
 This repo is set up for Claude Code. You can bring in other agents or bots later (another coding agent, a chat assistant with connectors, an automation bot). The board and `AGENTS.md` are what let them work together: the board holds the work and the notes, and `AGENTS.md` holds the rules.
 

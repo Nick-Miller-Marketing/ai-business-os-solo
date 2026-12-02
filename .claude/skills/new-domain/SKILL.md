@@ -3,7 +3,7 @@ name: new-domain
 description: Add a new domain to the business OS - a new brand, product line, client, offer or area of work. Creates the domain on the board with its definition of success, creates the matching folder with its AGENTS.md and context.md, and gathers its context. Use when the owner says "add a domain", "new domain", "set up a new brand", "onboard a new client" or "start a new area".
 ---
 
-> AI Business OS (solo), created by Nick Miller, Nick Miller Marketing.
+> AI Business OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
 
 # New domain
 
