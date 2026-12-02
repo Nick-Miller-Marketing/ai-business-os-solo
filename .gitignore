@@ -1,0 +1,21 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+# Note: *.key also skips Keynote files. Remove that line if you keep decks here.
+*.key
+*credentials*.json
+*service-account*.json
+*token*.json
+.secrets/
+
+# Claude Code personal settings (may hold local paths or tokens)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
