@@ -40,7 +40,7 @@ A board tool works with this only if it can hold domains, epics and stories in t
 ## Quick start
 
 1. **Get the repo.** On GitHub, click "Use this template" and choose **Private** for your copy, because it will hold your business details. Then clone or download your copy and open the folder in Claude Code.
-2. **Set up your board** in Notion, Asana or ClickUp with Vision, Domains, Epics, Stories and Context.
+2. **Set up your board** in Notion, Asana or ClickUp with Vision, Domains, Epics, Stories and Context. On Notion, duplicate the ready-made [AI Business OS Notion template](https://nickmillermarketing.notion.site/AI-Business-OS-Notion-template-42ac345575b481a28f6ac632e7b50a87): the databases come linked, with a sample domain to show what good looks like.
 3. **Connect Claude Code to the board** with the board's connector or MCP server. Most sign in through your browser and need no key. If a tool does need a key, keep it in `.env`, never in a committed file.
 4. **Fill in `AGENTS.md`.** Replace the `[placeholders]` with your name, business and board links.
 5. **Add your first domain.** Ask Claude Code to "add a domain" (or type `/new-domain`). The skill interviews you and sets up the board card and folder.
