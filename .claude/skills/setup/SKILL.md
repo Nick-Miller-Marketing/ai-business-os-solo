@@ -53,19 +53,19 @@ Create nothing until the owner says yes. A yes covers only what was shown.
 
 1. **Vision:** replace the bracketed prompts on the Vision page with the owner's answers. Leave any prompt they skipped.
 2. **Domains:** each domain page follows the layout of the Infrastructure and sample pages: a "Definition of success" heading, then a "Context" heading.
-   - Infrastructure already exists. If the owner changed its definition of success, replace the suggested text under its "Definition of success" heading. Replace `[owner]` and the date in its "Created with" line with the owner's name and today's date.
+   - Infrastructure already exists. Under its "Definition of success" heading, put the owner's version if they changed it; if they kept it, remove only the "(Suggested. Change it to fit you.)" note. Then add "Set up with [owner]'s yes, YYYY-MM-DD" at the end of the page.
    - Add a row for each other domain, Status "Active", with its definition of success and its context under those headings, and "Created with [owner]'s yes, YYYY-MM-DD".
 3. **Context database:** if they want it, add one page per domain with Status "Current", linked to its domain, holding the context answers that don't fit on the domain page, and link to it from the domain page. If they don't want it, leave it empty and tell them they can delete it themselves; nothing else depends on it. Never delete it for them.
 4. **Epic and stories:** follow the layout of the sample epic and stories. Add the epic (linked to its domain, Status "Planned", its definition of done under a "Done when" heading) and its stories (linked to the epic and the domain, Status "To do", done-when in the page body). Start each story with a short current-state block: not started, next step, no blockers. Write "Created with [owner]'s yes, YYYY-MM-DD" in each.
 5. **Sample:** delete the sample domain, epic and stories only if the owner said yes to that in step 3.
-6. **Folders:** for each domain, Infrastructure included, copy `domains/_template/` to `domains/<folder-name>/`. Fill in its `AGENTS.md` (domain name, link to the domain's page, context link) and `context.md` (pointers). Leave its `CLAUDE.md` as it is.
+6. **Folders:** for each domain, Infrastructure included, copy `domains/_template/` to `domains/<folder-name>/`. Fill in its `AGENTS.md` (domain name, link to the domain's page, context link) and `context.md` (pointers). Under "Rules for this domain", add any rule the owner gave for that domain (for example from its off-limits answer), or delete the placeholder line if there are none. In `context.md`, replace the example note with "YYYY-MM-DD Set up with the setup skill." Leave its `CLAUDE.md` as it is.
 7. **`AGENTS.md`:** fill in "Who this is for" (owner, business, board tool and the links to the board, Domains, Epics, Stories and Context, and the Vision page). Replace the placeholder line under "Domains" with one line per domain: name (`domains/<folder-name>`) - one line.
 
 If a step fails, stop, say what was and wasn't created, and don't retry anything that could make duplicates.
 
 ## 5. Check
 
-Open the board and confirm: the Vision page is filled in, every domain has a definition of success, the epic and stories link to the right domain and epic, and the stories show on the board under To do. Confirm every folder exists and no `[placeholder]` is left in `AGENTS.md` except ones the owner chose to skip. Report anything that doesn't match.
+Open the board and confirm: the Vision page is filled in, every domain has a definition of success, the epic and stories link to the right domain and epic, and the stories show on the board under To do. Confirm every folder exists and no `[placeholder]` is left in the top-level `AGENTS.md` or the new domain folders, except ones the owner chose to skip. Report anything that doesn't match.
 
 ## 6. Report and close
 
