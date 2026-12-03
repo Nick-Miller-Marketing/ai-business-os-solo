@@ -48,7 +48,7 @@ ai-business-os-solo/            your top-level business OS folder
     _template/                  copied by the new-domain skill
     _archive/                   archived domains, nothing deleted
   docs/                         guides
-  .claude/skills/               end-session, new-domain, archive-domain
+  .claude/skills/               setup, end-session, new-domain, archive-domain
 ```
 
 Folder names are a short lower-case version of the domain name on the board, with hyphens. Sub-folders per epic inside a domain are optional; the default is flat.
@@ -96,6 +96,7 @@ Long pages cost tokens every time an agent reads them.
 
 ## Skills
 
+- `setup`: first-time setup. Interviews the owner and fills in the board, the domain folders and this file's placeholders.
 - `end-session`: closes a working session. Summary, notes on the stories worked on, docs check, commit offer.
 - `new-domain`: adds a domain to the board and creates its folder.
 - `archive-domain`: archives a domain on the board and moves its folder to `domains/_archive/`. Deletes nothing.
