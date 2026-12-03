@@ -38,6 +38,20 @@ A board tool works with this only if it can hold domains, epics and stories in t
 | `.claude/skills/archive-domain/` | Archives a domain on the board and moves its folder to `domains/_archive/`. |
 | `docs/connecting-other-agents.md` | How to bring other agents or bots in safely. |
 
+## Set up with one prompt
+
+Open Claude Code in any folder and paste this. It makes your own private copy of the repo, connects your board, and hands over to `/setup`. Prefer doing it by hand? Use the Quick start below.
+
+```text
+Set me up with the AI Business OS (https://github.com/Nick-Miller-Marketing/ai-business-os-solo). Ask me one question at a time, and ask before you create anything or run a command that changes something.
+
+1. Ask whether this is for me alone (solo) or for a team. The team version isn't out yet, so if I say team, tell me that and offer the solo version.
+2. Ask which board tool I use: Notion, Asana or ClickUp. For Notion, tell me to duplicate the template first: https://nickmillermarketing.notion.site/AI-Business-OS-Notion-template-42ac345575b481a28f6ac632e7b50a87. For Asana or ClickUp, tell me the board needs places for Domains, Epics and Stories (and Context if I want it), in that order, and wait until I say they're there.
+3. Make my own PRIVATE copy of the repo from the template and download it. Ask me for a name (suggest "business-os") and where to put it. If the GitHub CLI (gh) is installed and signed in, use: gh repo create <name> --private --template Nick-Miller-Marketing/ai-business-os-solo --clone. Otherwise walk me through GitHub's "Use this template" button with Private selected, then clone my copy. Never push anything to the public template repo, and never make my copy public.
+4. Connect my board tool to Claude Code in my new folder, using the tool's official MCP server. Check the tool's current docs for the right command first. For Notion it is usually: claude mcp add --transport http notion https://mcp.notion.com/mcp. Add it with local scope, run from inside my new folder.
+5. Tell me exactly what to do next: open a new Claude Code session in my new folder, sign in to the board through /mcp if asked, make sure the sign-in covers my board's page, then type /setup. Give me the folder's full path and my board link so I can paste them.
+```
+
 ## Quick start
 
 1. **Get the repo.** On GitHub, click "Use this template" and choose **Private** for your copy, because it will hold your business details. Then clone or download your copy and open the folder in Claude Code.
