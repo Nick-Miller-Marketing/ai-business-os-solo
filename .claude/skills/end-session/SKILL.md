@@ -46,7 +46,7 @@ Make clear, small updates. Ask before changing a rule.
 
 If this folder is not a git repo, skip this step and say so.
 
-Show the files that would be committed and a proposed message. Commit only the files this session changed, staged by path. Never commit `.env` or anything with a key in it. Don't commit or push until the owner says yes.
+Show the files that would be committed and a proposed message. Commit only the files this session changed, staged by path. Never commit `.env` or anything with a key in it. Don't commit or push until the owner says yes. Before any push, follow "Keep your copy private" in `AGENTS.md`.
 
 ## 5. Close
 

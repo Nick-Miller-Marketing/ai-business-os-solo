@@ -40,21 +40,24 @@ A board tool works with this only if it can hold domains, epics and stories in t
 
 ## Set up with one prompt
 
-Open Claude Code in any folder and paste this. It makes your own private copy of the repo, connects your board, and hands over to `/setup`. Prefer doing it by hand? Use the Quick start below.
+Open Claude Code in an empty folder and paste this. It makes your own private copy of the repo, connects your board, and hands over to `/setup`. Prefer doing it by hand? Use the Quick start below.
 
 ```text
 Set me up with the AI Business OS (https://github.com/Nick-Miller-Marketing/ai-business-os-solo). Ask me one question at a time, and ask before you create anything or run a command that changes something.
 
 1. Ask whether this is for me alone (solo) or for a team. The team version isn't out yet, so if I say team, tell me that and offer the solo version.
-2. Ask which board tool I use: Notion, Asana or ClickUp. For Notion, tell me to duplicate the template first: https://nickmillermarketing.notion.site/AI-Business-OS-Notion-template-42ac345575b481a28f6ac632e7b50a87. For Asana or ClickUp, tell me the board needs places for Domains, Epics and Stories (and Context if I want it), in that order, and wait until I say they're there.
-3. Make my own PRIVATE copy of the repo from the template and download it. Ask me for a name (suggest "business-os") and where to put it. If the GitHub CLI (gh) is installed and signed in, use: gh repo create <name> --private --template Nick-Miller-Marketing/ai-business-os-solo --clone. Otherwise walk me through GitHub's "Use this template" button with Private selected, then clone my copy. Never push anything to the public template repo, and never make my copy public.
-4. Connect my board tool to Claude Code in my new folder, using the tool's official MCP server. Check the tool's current docs for the right command first. For Notion it is usually: claude mcp add --transport http notion https://mcp.notion.com/mcp. Add it with local scope, run from inside my new folder.
-5. Tell me exactly what to do next: open a new Claude Code session in my new folder, sign in to the board through /mcp if asked, make sure the sign-in covers my board's page, then type /setup. Give me the folder's full path and my board link so I can paste them.
+2. Ask which board tool I use: Notion, Asana or ClickUp. For Notion, tell me to duplicate the template first: https://nickmillermarketing.notion.site/AI-Business-OS-Notion-template-42ac345575b481a28f6ac632e7b50a87. For Asana or ClickUp, tell me the board needs a Vision page and places for Domains, Epics and Stories (and Context if I want it), in that order. Either way, wait until I paste the link to MY OWN board, and keep it for step 5.
+3. Make my own PRIVATE copy of the repo from the template. Ask me for a name (suggest "business-os") and where to put it.
+   - Best way: the GitHub CLI (gh). If it isn't installed or signed in, offer to walk me through installing it and running gh auth login. Then use: gh repo create <name> --private --template Nick-Miller-Marketing/ai-business-os-solo --clone.
+   - If I'd rather not use gh: walk me through GitHub's "Use this template" button with Private selected, then Code > Download ZIP on MY copy, and unzip it where I chose.
+   - Never clone, download or fork the public template itself (forks of public repos are public), and never make my copy public. Once it exists, check it is private (gh repo view --json visibility, or ask me to look on GitHub) and stop if it isn't.
+4. Connect my board tool to Claude Code in my new folder, using the tool's official MCP server. From inside my new folder, run claude mcp list first; if a connector for my board tool is already there, skip this step. Otherwise check the tool's current docs for the right command. For Notion it is usually: claude mcp add --transport http notion https://mcp.notion.com/mcp (local scope, the default).
+5. Tell me exactly what to do next: open a new Claude Code session in my new folder, sign in to the board through /mcp if asked (choose the workspace or account where my board lives), then type /setup. Give me the folder's full path and my board link so I can paste them.
 ```
 
 ## Quick start
 
-1. **Get the repo.** On GitHub, click "Use this template" and choose **Private** for your copy, because it will hold your business details. Then clone or download your copy and open the folder in Claude Code.
+1. **Get the repo.** On GitHub, click "Use this template" and choose **Private** for your copy, because it will hold your business details. Don't use Fork (forks of public repos are public), and never switch your copy to Public later: that would publish its whole history. Then clone or download your copy and open the folder in Claude Code.
 2. **Set up your board** in Notion, Asana or ClickUp with Vision, Domains, Epics, Stories and Context. On Notion, duplicate the ready-made [AI Business OS Notion template](https://nickmillermarketing.notion.site/AI-Business-OS-Notion-template-42ac345575b481a28f6ac632e7b50a87): the databases come linked, with a sample domain to show what good looks like.
 3. **Connect Claude Code to the board** with the board's connector or MCP server. Most sign in through your browser and need no key. If a tool does need a key, keep it in `.env`, never in a committed file.
 4. **Fill in `AGENTS.md`.** Replace the `[placeholders]` with your name, business and board links. Or type `/setup`: Claude Code interviews you, then fills in `AGENTS.md`, your vision, your domains and a first epic with a few stories, and creates the domain folders (steps 4 and 5 in one go).
