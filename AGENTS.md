@@ -26,8 +26,8 @@ When a lower source disagrees with a higher one, the higher one wins. Tell the o
 
 ## How the board works
 
-- **Domains:** the big areas of your work (a product line, a brand, a client, your own marketing, finance). Each has a definition of success.
-- **Epics:** a body of work inside a domain, with a clear outcome.
+- **Domains:** the big areas of your work (a product line, a brand, a client, your own marketing, finance). A domain page holds its definition of success, what the domain is, and the essentials anyone with a stake in it needs to know. No running notes.
+- **Epics:** a body of work inside a domain, with a clear outcome. An epic page holds its outcome and done-when, plus links to its stories and context. No long notes: it links out to them.
 - **Stories:** one piece of work inside an epic, small enough to finish. Each story page holds its own dated notes, so any agent can pick it up cold.
 - **Context:** durable facts other agents need, tied to a domain.
 
@@ -78,22 +78,24 @@ Moved to `domains/_archive/` by the archive-domain skill. One line each, with th
 
 ## Writing to the board
 
+- **Notes go on stories and context pages only.** Never add notes, logs or long write-ups to a domain or an epic page. A domain page stays its definition of success and the essentials about the domain. An epic page stays its outcome, done-when and links: when an epic needs a note, put it on the relevant story or context page and, if it helps, add a one-line link to it from the epic. If you find notes on a domain or epic, tell the owner and offer to move them, word for word, to a story or context page.
 - **Notes after work.** After work that moves something forward, add a dated note to the story's page body in the same turn: what was done, what's left, links. Notes go in the page body, not in comments, so every agent can read them.
-- **Decisions go on the board in the same turn.** A decision is anything the owner says that changes how work is done or prioritised: a rule, a priority, a yes or no, a change of scope. Add one dated line with the owner's exact words to the story, epic or context page it belongs to. If there is no clear home, ask where it goes.
+- **Decisions go on the board in the same turn.** A decision is anything the owner says that changes how work is done or prioritised: a rule, a priority, a yes or no, a change of scope. Add one dated line with the owner's exact words to the story or context page it belongs to. A decision that changes a domain's definition of success or an epic's outcome or done-when updates that field, with a one-line dated "Changed with [owner]'s yes" next to it. If there is no clear home, ask where it goes.
 - **New stories and epics need a yes.** Propose them (title, domain, epic, done-when). Create one only after the owner says yes to that specific one, and write "Created with [owner]'s yes, YYYY-MM-DD" in it.
 - **Statuses belong to the owner.** Change a status only when the owner tells you to.
 - **One home per fact.** Each fact lives in one place (usually its story). Other pages link there instead of copying it.
 - **Check before you say it's not done.** Before telling the owner something is blocked or unfinished, open the story, read to the newest note, and check the real thing (the page, the file, the account). If it's done, say so and note it.
 
-## Keep story pages lean
+## Keep story and context pages lean
 
 Long pages cost tokens every time an agent reads them.
 
 - Keep a short **current-state block** at the top of each story: Done or not (with date and link), what's next, open blockers, and a list of archive pages. It is the one block agents edit in place; everything else is append-only dated notes.
 - **Trim at about 2,500 words.** When a story page you are working on passes about 2,500 words, move older notes that are no longer needed (finished steps, resolved blockers, superseded plans) word for word to an archive page under the story, named "Archive (YYYY-MM-DD to YYYY-MM-DD)". Keep on the main page the current-state block, open items, anything still live, and every decision that still applies. Then add a note: "Trimmed: moved N notes to [archive link]".
 - Trimming moves text, it never deletes or rewrites it. Copy the notes to the archive page first, check every note is there word for word, and only then remove them from the main page. Archive pages under a story don't need a separate yes.
-- Only trim stories. Never trim the vision or a definition of success.
-- **Archived is never missing.** If something isn't on the main page, check its archive pages (newest first) before saying it can't be found.
+- **Context pages too.** When a context page you are working on passes about 2,500 words, trim it the same way, to an archive page under the context page. Move only dated notes and facts that are outdated or superseded. Facts that are still true always stay on the main page.
+- Only trim stories and context pages. Never trim the vision or a definition of success. Domain and epic pages hold no notes, so they never need trimming (see "Writing to the board").
+- **Archived is never missing.** If something isn't on a story or context page, check its archive pages (newest first) before saying it can't be found.
 
 ## Skills
 

@@ -15,7 +15,7 @@ Archiving puts a domain away without losing anything. Nothing is deleted, on the
 2. List its open epics and stories (anything not done), with titles and statuses.
 3. Ask the owner:
    - Is anything still worth carrying over to another domain? If so, which items and where?
-   - Is there a closing note to record (why it's archived, final results, where final files live)?
+   - Is there a closing note to record (why it's archived, final results, where final files live)? Keep it to one or two lines on the domain. Anything longer goes on a context page (or a final story), linked from the closing note.
 
 ## 2. Show the plan and get a yes
 

@@ -23,11 +23,12 @@ For each story worked on this session, add a dated note to its page body (under 
 
 Then update the story's current-state block at the top if anything in it changed (done or not, next step, blockers).
 
-If a story page is now over about 2,500 words, trim it as described under "Keep story pages lean" in `AGENTS.md`.
+If a story or context page you wrote to is now over about 2,500 words, trim it as described under "Keep story and context pages lean" in `AGENTS.md`.
 
 Rules:
 
 - Notes go in the page body, never only in a comment.
+- Notes go on stories and context pages only, never on a domain or epic page (see "Writing to the board" in `AGENTS.md`).
 - Don't change a status, and don't create a story or epic, without the owner's yes to that specific one. Suggest them in step 5 instead.
 - If work this session doesn't match any story, list it in step 5 as a question.
 - If the board connector fails, reconnect it or tell the owner. Don't skip the notes.

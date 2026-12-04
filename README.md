@@ -69,7 +69,8 @@ Set me up with the AI Business OS (https://github.com/Nick-Miller-Marketing/ai-b
 - Agents ask before deleting, publishing, sending, spending money or changing billing.
 - Secrets never go in the repo, the board or chat.
 - Decisions get logged on the board in your own words, the same turn you make them.
-- Story pages get trimmed at about 2,500 words. Old notes move, word for word, to archive pages.
+- Notes live on stories and context pages only. Domain pages keep their definition of success and essentials; epic pages keep their outcome and link out to notes.
+- Story and context pages get trimmed at about 2,500 words. Old notes move, word for word, to archive pages. Facts that are still true stay put.
 - Statuses and new stories need your yes.
 
 ## Licence
