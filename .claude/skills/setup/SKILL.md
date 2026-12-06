@@ -9,7 +9,7 @@ description: First-time setup of the business OS. Interviews the owner one quest
 
 Takes the owner from an empty board to a working one in one session. Ask one question at a time. There is no time limit: go at the owner's pace, and let people who know their answers move faster.
 
-**The board's structure is fixed.** Fill in pages and add rows only. Never add, rename or delete a database, list, field, property or status option. If something seems to need a structure change, stop and tell the owner instead. ClickUp is the exception: setup builds its structure (see "ClickUp layout").
+**The board's structure is fixed.** Fill in pages and add rows only. Never add, rename or delete a database, list, field, property or status option. If something seems to need a structure change, stop and tell the owner instead. ClickUp and Asana are the exceptions: setup builds their structure (see "ClickUp layout" and "Asana layout").
 
 ## 1. Connect the board
 
@@ -17,7 +17,10 @@ Takes the owner from an empty board to a working one in one session. Ask one que
 2. Ask for the link to their own board. Work only on that board; never on the public template or anyone else's copy. A link on nickmillermarketing.notion.site is the public template, not their copy: ask them to duplicate it and send the link to the copy.
 3. **Notion:** they should have duplicated the AI Business OS Notion template (link in `README.md`). If not, send them the link and wait for the link to their copy. Check that Claude Code's Notion connector can open that page and its Vision page and Domains, Epics, Stories and Context databases. If it can't: with Notion's hosted connector, ask them to sign in again through `/mcp` and pick the workspace where they duplicated the template; with a Notion API integration, ask them to add the integration under the page's ••• menu > Connections. Then check again.
 4. **ClickUp:** check that Claude Code's ClickUp connector is signed in to their workspace; if not, ask them to sign in through `/mcp`. Ask which Space to use, and suggest an empty one. Create a new Space only with their yes. Setup builds everything there (see "ClickUp layout"), so don't ask them to build anything by hand. If they're on the free plan, tell them the Docs setup creates are visible only to them, and a team needs a paid ClickUp plan to share the Vision and Context Docs.
-5. **Asana:** ask them to point you to the place they set up for the Vision page, Domains, Epics and Stories (and Context, if they want it), and check that Claude Code's connector can read and write there. If the structure isn't there yet, stop: say what's missing and that the board needs a Vision page, then domains, epics and stories in that order.
+5. **Asana:** the layout needs Asana Advanced or above, because it uses portfolios, goals and tables. Ask which plan they're on. On Personal or Starter, stop: say the Asana setup needs Advanced (Asana's free trial starts on Advanced). Then check two connections:
+   - **Asana connector (MCP):** builds projects, tasks and the Context tables. Check it's signed in to their workspace. If not, they register an "MCP app" in the Asana developer console (Asana doesn't register Claude Code by itself), set its redirect URL to exactly `http://localhost:8765/callback`, click Save, then sign in through `/mcp`. If the browser shows "connection refused" on the callback page, paste that address into the `/mcp` box straight away, before the sign-in times out.
+   - **Asana personal access token:** builds what the connector can't: portfolios, goals, and adding projects to portfolios. They create one in the same Asana developer console ("Create new token") and save it themselves as `ASANA_ACCESS_TOKEN` in `.env`, or outside this folder. Never ask them to paste it into the chat. Read it only to call `app.asana.com`, and never print it. Check it with a read-only call before building anything.
+   Ask which team the projects go in. Setup builds everything else (see "Asana layout").
 
 Use the board tool's connector, not the browser.
 
@@ -31,6 +34,18 @@ Use the board tool's connector, not the browser.
 - **Docs:** create them as PERSONAL and pin them to the sidebar. Other settings fail with "Access denied" on the free plan.
 - There's no Context database and no sample in ClickUp.
 
+### Asana layout
+
+- **Vision:** a goal named "Vision: <one line>", with the full vision text in its description. Asana won't create a goal without a time period: ask the owner which one to use. An estimate is fine, and a long one is fine; they change it by hand later. The "Our mission" box on Asana's strategy map can't be read or written by the connector or the API, so it isn't used. The owner may paste the vision there by hand, but the Vision goal is the copy agents read.
+- **Domain:** a portfolio named after the domain, inside a top-level portfolio "Domains" that lists every domain.
+- **Definition of success:** a goal named "<Domain>: <definition of success>", a sub-goal of the Vision goal, with the domain's portfolio linked to it as supporting work. Same time-period question as the Vision goal.
+- **Epic:** a project named "<Domain> - <Epic>" in its domain's portfolio, board view, sections To do, Ready, Doing, Blocked, Done, with its definition of done in the project description under "Done when". Every project starts with its domain name, so it sorts next to its domain.
+- **Story:** a task in its epic's To do section. Its description holds the current-state block and the done-when.
+- **Context:** a table "<Domain> - Context" (Knowledge > Tables) with a text field "Detail" and a Status field (Current, Archived). One record per fact, under about 300 words, named "Topic - Fact" (for example "Customers - Who they are"); a topic is the group of records that share its name, so only records have a length limit. When a record passes 300 words, split it. When a fact goes out of date, set it to Archived rather than deleting it; agents can still read archived records. Big source documents go on their record as an attachment or a link, next to a short summary.
+- **Not used:** Asana Pages (no connector or API access, so agents can't read them) and teams per domain (portfolios already group by domain; teams are only for access, and the owner can add them later).
+- **By hand, after setup:** the API can't star things, so the owner stars the Domains portfolio, the Vision goal and each Context table. Asana's default "first project" with placeholder tasks: offer to delete it, and delete it only with the owner's yes.
+- There's no sample in Asana.
+
 ## 2. Interview
 
 Ask these in order, one at a time. Write down the owner's answers in their own words.
@@ -42,7 +57,7 @@ Ask these in order, one at a time. Write down the owner's answers in their own w
 5. **Your domains.** What are the big areas of your work? (A brand, a product line, a client, your own marketing, finance.) For each one:
    - its name, plus a short folder name in lower-case with hyphens (suggest one and confirm it)
    - its definition of success, ideally with a number and a timeframe. Check it serves the vision; if it seems to pull against it, say so.
-6. **Context.** For each domain ask: "Anything else an agent should know about this domain?" (offers, customers, voice, key links, anything off-limits). Take whatever they give; don't push for everything. In ClickUp, the answers become fact sub-pages in the domain's Context Doc. In Notion, ask whether they also want the Context database: separate pages for extra facts per domain, useful once a domain has more than fits on its page. Last, ask where they keep files for each domain (a folder or drive link); skipping is fine.
+6. **Context.** For each domain ask: "Anything else an agent should know about this domain?" (offers, customers, voice, key links, anything off-limits). Take whatever they give; don't push for everything. In ClickUp, the answers become fact sub-pages in the domain's Context Doc. In Asana, they become records in the domain's Context table. In Notion, ask whether they also want the Context database: separate pages for extra facts per domain, useful once a domain has more than fits on its page. Last, ask where they keep files for each domain (a folder or drive link); skipping is fine.
 7. **First epic.** Which domain needs attention first, and what is the first body of work there? Get the epic's name and its definition of done.
 8. **First stories.** Break that epic into two to four stories, each small enough to finish, each with a one-line done-when. Suggest them from what the owner said and let them edit.
 9. **The sample (Notion only).** The Notion template ships with a sample (the Newsletter domain, one epic and two stories). Ask whether to keep it for reference or delete it once their own rows are in.
@@ -61,11 +76,15 @@ Show, in a short list:
 
 For ClickUp, show the "ClickUp layout" with the owner's names instead, plus the status dry run. The "Active" and "Planned" statuses are Notion only, because ClickUp Folders and Lists have no status.
 
+For Asana, show the "Asana layout" with the owner's names instead: the Vision goal and its time period, the Domains portfolio, each domain's portfolio and goal, the Context tables with their first records, the epic project and its story tasks. Say which parts need Advanced, and list what the owner does by hand afterwards (starring, and the default project if they keep it).
+
 Create nothing until the owner says yes. A yes covers only what was shown.
 
 ## 4. Create
 
 **ClickUp:** instead of items 1 to 5, build the "ClickUp layout" in this order: statuses, Vision Doc, each domain's Folder and Context Doc with its fact sub-pages, the epic List, the story tasks. Write "Created with [owner]'s yes, YYYY-MM-DD" on each Context Doc's main page, the List description and each task. Items 6 and 7 are the same for every tool.
+
+**Asana:** instead of items 1 to 5, build the "Asana layout" in this order: Vision goal, Domains portfolio, each domain's portfolio and its goal (sub-goal of the Vision goal, portfolio linked as supporting work), each domain's Context table and records, the epic project (added to its domain's portfolio) and its story tasks. Use the personal access token for portfolios, goals and adding projects to portfolios; use the connector for everything else. Read each one back after creating it. Write "Created with [owner]'s yes, YYYY-MM-DD" in each goal description, the project description and each task. Delete the default project only if the owner said yes to that in step 3. Items 6 and 7 are the same for every tool; in item 6 the context link is the domain's Context table.
 
 1. **Vision:** replace the bracketed prompts on the Vision page with the owner's answers. Leave any prompt they skipped. If none are left, remove the intro line that says to replace the prompts in brackets.
 2. **Domains:** each domain page follows the layout of the Infrastructure and sample pages: a "Definition of success" heading, then a "Context" heading.
@@ -81,7 +100,7 @@ If a step fails, stop, say what was and wasn't created, and don't retry anything
 
 ## 5. Check
 
-Open the board and confirm: the Vision page is filled in, every domain has a definition of success, the epic and stories link to the right domain and epic, and the stories show on the board under To do. For ClickUp: the Vision Doc, each Context Doc with a definition of success, the epic List and the story tasks under "to do" are all there. Confirm every folder exists and no `[placeholder]` is left in the top-level `AGENTS.md` or the new domain folders, except ones the owner chose to skip. Report anything that doesn't match.
+Open the board and confirm: the Vision page is filled in, every domain has a definition of success, the epic and stories link to the right domain and epic, and the stories show on the board under To do. For ClickUp: the Vision Doc, each Context Doc with a definition of success, the epic List and the story tasks under "to do" are all there. For Asana: the Vision goal with the domain goals under it, each domain portfolio inside Domains and linked to its goal, each Context table with its records, the epic project in its domain's portfolio and the story tasks under To do. Then remind the owner to star the Domains portfolio, the Vision goal and the Context tables. Confirm every folder exists and no `[placeholder]` is left in the top-level `AGENTS.md` or the new domain folders, except ones the owner chose to skip. Report anything that doesn't match.
 
 ## 6. Report and close
 
