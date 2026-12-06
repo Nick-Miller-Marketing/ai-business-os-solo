@@ -28,10 +28,10 @@ Use the board tool's connector, not the browser.
 
 - **Statuses:** the Space uses to do, ready, doing, blocked, done. Show the change as a dry run in step 3, and make it only after the yes. Rename the existing statuses rather than removing them. ClickUp saves status names in lower case and shows them capitalised.
 - **Vision:** a Doc called "Vision" at Space level, pinned to the sidebar.
-- **Domain:** a Folder. Folders can't hold a description, so each domain gets a Doc "<Domain> - Context" in its Folder. The main page holds a "Definition of success" heading with the definition, then a "Context" heading with one line: "One sub-page per fact, under about 300 words, named 'Topic - Fact'." Each fact is a sub-page.
+- **Domain:** a Folder, Infrastructure included. Folders can't hold a description, so each domain gets a Doc "<Domain> - Context" in its Folder. The main page holds a "Definition of success" heading with the definition, then a "Context" heading with one line: "One sub-page per fact, under about 300 words, named 'Topic - Fact'." Each fact is a sub-page.
 - **Epic:** a List in its domain's Folder, with its definition of done in the List description under "Done when".
 - **Story:** a task in its epic's List, status to do. Its description holds the current-state block and the done-when.
-- **Docs:** create them as PERSONAL and pin them to the sidebar. Other settings fail with "Access denied" on the free plan.
+- **Docs:** create them as PERSONAL and pin them to the sidebar. Other settings fail with "Access denied" on the free plan. Create each Doc without a first page, then add a named page, so no blank page is left.
 - There's no Context database and no sample in ClickUp.
 
 ### Asana layout
@@ -52,7 +52,7 @@ Ask these in order, one at a time. Write down the owner's answers in their own w
 
 1. **About you.** Your name, and what you do in one line.
 2. **The business.** Its name, and in a line or two what it sells and to whom.
-3. **Vision.** Go through the Vision page's four prompts: what you're building and why; an ordinary great day 12 to 24 months from now; two or three signs you'll know it's working (ideally with numbers); what you won't do. Skip any they don't want to answer yet and leave its prompt in place.
+3. **Vision.** Ask the four vision prompts (in Notion they're on the Vision page): what you're building and why; an ordinary great day 12 to 24 months from now; two or three signs you'll know it's working (ideally with numbers); what you won't do. Skip any they don't want to answer yet: in Notion, leave its prompt in place; in ClickUp and Asana, leave it out and list it in the report as left for later.
 4. **Infrastructure domain.** Every setup has it (folder `domains/infrastructure`): the system itself (this repo, the board, the agents and tools). Offer the suggested definition of success, "An always-optimized system that keeps evolving and improving itself", and ask whether to keep it or change it.
 5. **Your domains.** What are the big areas of your work? (A brand, a product line, a client, your own marketing, finance.) For each one:
    - its name, plus a short folder name in lower-case with hyphens (suggest one and confirm it)
@@ -82,7 +82,7 @@ Create nothing until the owner says yes. A yes covers only what was shown.
 
 ## 4. Create
 
-**ClickUp:** instead of items 1 to 5, build the "ClickUp layout" in this order: statuses, Vision Doc, each domain's Folder and Context Doc with its fact sub-pages, the epic List, the story tasks. Write "Created with [owner]'s yes, YYYY-MM-DD" on each Context Doc's main page, the List description and each task. Items 6 and 7 are the same for every tool.
+**ClickUp:** instead of items 1 to 5, build the "ClickUp layout" in this order: statuses, Vision Doc, each domain's Folder and Context Doc with its fact sub-pages, the epic List, the story tasks. Write "Created with [owner]'s yes, YYYY-MM-DD" on each Context Doc's main page, the List description and each task. Items 6 and 7 are the same for every tool, with two ClickUp changes: in item 6, the domain's link and the context link are both its Context Doc; in item 7, the board link is the Space, and for Domains, Epics, Stories and Context write where they live (a Folder per domain, a List per epic in its Folder, tasks in the List, a Context Doc in each Folder).
 
 **Asana:** instead of items 1 to 5, build the "Asana layout" in this order: Vision goal, Domains portfolio, each domain's portfolio and its goal (sub-goal of the Vision goal, portfolio linked as supporting work), each domain's Context table and records, the epic project (added to its domain's portfolio) and its story tasks. Use the personal access token for portfolios, goals and adding projects to portfolios; use the connector for everything else. Read each one back after creating it. Write "Created with [owner]'s yes, YYYY-MM-DD" in each goal description, the project description and each task. Delete the default project only if the owner said yes to that in step 3. Items 6 and 7 are the same for every tool; in item 6 the context link is the domain's Context table.
 
