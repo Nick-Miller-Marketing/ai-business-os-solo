@@ -37,6 +37,15 @@ A board tool works with this only if it can hold domains, epics and stories in t
 | `.claude/skills/new-domain/` | Adds a domain to the board and creates its folder. |
 | `.claude/skills/archive-domain/` | Archives a domain on the board and moves its folder to `domains/_archive/`. |
 | `docs/connecting-other-agents.md` | How to bring other agents or bots in safely. |
+| `docs/claude-desktop.md` | Copy-paste preferences and project instructions for the Claude desktop or web app. |
+
+## What you need
+
+- **A Claude plan that includes Claude Code**, with Claude Code installed on your computer.
+- **A GitHub account.** A free one is fine. Your copy of the repo lives there, private.
+- **A Notion, Asana or ClickUp account** for your board. Asana needs the Advanced plan or above (its free trial starts on Advanced). Tool-specific notes: [docs/asana-setup.md](docs/asana-setup.md), [docs/clickup-setup.md](docs/clickup-setup.md).
+
+That's all. The setup prompt below does the rest.
 
 ## Set up with one prompt
 
@@ -63,6 +72,18 @@ Set me up with the AI Business OS (https://github.com/Nick-Miller-Marketing/ai-b
 4. **Fill in `AGENTS.md`.** Replace the `[placeholders]` with your name, business and board links. Or type `/setup`: Claude Code interviews you, then fills in `AGENTS.md`, your vision, your domains and a first epic with a few stories, and creates the domain folders (steps 4 and 5 in one go).
 5. **Add your first domain.** Ask Claude Code to "add a domain" (or type `/new-domain`). The skill interviews you and sets up the board card and folder.
 6. **Work from stories.** Point Claude Code at a story, let it work, and finish with "end session" (or type `/end-session`).
+
+## After setup
+
+1. **Start on your first story.** `/setup` ends with a link to it. Open Claude Code in your folder and say "work on" followed by the story link.
+2. **End every session with `/end-session`.** It adds notes to the stories you worked on and offers to commit, so the next session picks up where you left off.
+3. **Add or retire domains** with `/new-domain` and `/archive-domain`. Nothing is ever deleted.
+4. **Also use the Claude desktop or web app?** Copy the preferences and project instructions in [docs/claude-desktop.md](docs/claude-desktop.md), so chats there follow the same rules.
+5. **Bringing in other agents?** Follow [docs/connecting-other-agents.md](docs/connecting-other-agents.md).
+
+### Big files
+
+Keep images, videos, PDFs and spreadsheets wherever you already store files, for example Google Drive, not in this repo. For housekeeping, give each domain its own folder there, named like the domain on your board, and link to the file from the story or context page that uses it.
 
 ## Ground rules baked in
 
