@@ -10,7 +10,7 @@ This guide is for owners who run their work in ClickUp. Claude Code builds the w
 - Claude Code, installed and signed in.
 - Your own private copy of this repo. The one-prompt setup in `README.md` makes it for you.
 
-**Free plan or paid?** On the free plan, the Vision and Context Docs that setup creates are visible only to you. If a team needs to read them, you need a paid ClickUp plan to share them. Everything else (Folders, Lists, tasks) is shared as normal.
+**Sharing the Docs with a team.** Setup creates the Vision and Context Docs as private, so at first only you can see them. To share one with your team, open it, tap Share, then Share entire Doc, and set Access Level to Entire Workspace. This works on the free plan. Everything else (Folders, Lists, tasks) is shared as normal.
 
 ## 1. Connect ClickUp to Claude Code
 
