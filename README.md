@@ -41,7 +41,7 @@ A board tool works with this only if it can hold domains, epics and stories in t
 
 ## What you need
 
-- **A Claude plan that includes Claude Code**, with Claude Code installed on your computer.
+- **A Claude plan that includes Claude Code**, with Claude Code installed on your computer ([how to install it](https://code.claude.com/docs/en/quickstart)).
 - **A GitHub account.** A free one is fine. Your copy of the repo lives there, private.
 - **A Notion, Asana or ClickUp account** for your board. Asana needs the Advanced plan or above (its free trial starts on Advanced). Tool-specific notes: [docs/asana-setup.md](docs/asana-setup.md), [docs/clickup-setup.md](docs/clickup-setup.md).
 
@@ -60,7 +60,7 @@ Set me up with the AI Business OS (https://github.com/Nick-Miller-Marketing/ai-b
    - Best way: the GitHub CLI (gh). If it isn't installed or signed in, offer to walk me through installing it and running gh auth login. Then use: gh repo create <name> --private --template Nick-Miller-Marketing/ai-business-os-solo --clone.
    - If I'd rather not use gh: walk me through GitHub's "Use this template" button with Private selected, then Code > Download ZIP on MY copy, and unzip it where I chose.
    - Never clone, download or fork the public template itself (forks of public repos are public), and never make my copy public. Once it exists, check it is private (gh repo view --json visibility, or ask me to look on GitHub) and stop if it isn't.
-4. Connect my board tool to Claude Code in my new folder, using the tool's official MCP server. From inside my new folder, run claude mcp list first; if a connector for my board tool is already there, skip this step. Otherwise check the tool's current docs for the right command. For Notion it is usually: claude mcp add --transport http notion https://mcp.notion.com/mcp (local scope, the default).
+4. Connect my board tool to Claude Code in my new folder, using the tool's official MCP server. From inside my new folder, run claude mcp list first; if a connector for my board tool is already there, skip this step. Otherwise check the tool's current docs for the right command. For Notion it is usually: claude mcp add --transport http notion https://mcp.notion.com/mcp (local scope, the default). For ClickUp or Asana, follow docs/clickup-setup.md or docs/asana-setup.md in my new folder (Asana needs an MCP app registered first).
 5. Tell me exactly what to do next: open a new Claude Code session in my new folder, sign in to the board through /mcp if asked (choose the workspace or account where my board lives), then type /setup. Give me the folder's full path and my board link so I can paste them.
 ```
 
