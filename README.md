@@ -1,6 +1,8 @@
-# AI Business OS (solo)
+# AI Kanban OS (solo)
 
 A simple operating system for running your business with AI agents. One board holds the work, one `AGENTS.md` file holds the rules, and Claude Code does the work in this folder.
+
+Why "Kanban": the whole framework is built on a Kanban board. Take the Kanban out and the rest is pretty much useless; it's the one thing tying everything together.
 
 Built for one person running one or more areas of work: a brand, a product line, a few clients, your own marketing.
 
@@ -52,12 +54,12 @@ That's all. The setup prompt below does the rest.
 Open Claude Code in an empty folder and paste this. It makes your own private copy of the repo, connects your board, and hands over to `/setup`. Prefer doing it by hand? Use the Quick start below.
 
 ```text
-Set me up with the AI Business OS (https://github.com/Nick-Miller-Marketing/ai-business-os-solo). Ask me one question at a time, and ask before you create anything or run a command that changes something.
+Set me up with the AI Kanban OS (https://github.com/Nick-Miller-Marketing/ai-kanban-os-solo). Ask me one question at a time, and ask before you create anything or run a command that changes something.
 
 1. Ask whether this is for me alone (solo) or for a team. The team version isn't out yet, so if I say team, tell me that and offer the solo version.
 2. Ask which board tool I use: Notion, Asana or ClickUp. For Notion, tell me to duplicate the template first: https://nickmillermarketing.notion.site/AI-Business-OS-Notion-template-42ac345575b481a28f6ac632e7b50a87. For ClickUp, tell me /setup builds the board for me in a Space I pick, so I only need my workspace link. For Asana, tell me I need the Advanced plan or above (Asana's free trial starts on Advanced) and that /setup builds the board for me, so I only need my workspace link; /setup will also ask me for an Asana personal access token, which I save in a file myself, never in the chat. Either way, wait until I paste the link to MY OWN board or workspace, and keep it for step 5.
 3. Make my own PRIVATE copy of the repo from the template. Ask me for a name (suggest "business-os") and where to put it.
-   - Best way: the GitHub CLI (gh). If it isn't installed or signed in, offer to walk me through installing it and running gh auth login. Then use: gh repo create <name> --private --template Nick-Miller-Marketing/ai-business-os-solo --clone.
+   - Best way: the GitHub CLI (gh). If it isn't installed or signed in, offer to walk me through installing it and running gh auth login. Then use: gh repo create <name> --private --template Nick-Miller-Marketing/ai-kanban-os-solo --clone.
    - If I'd rather not use gh: walk me through GitHub's "Use this template" button with Private selected, then Code > Download ZIP on MY copy, and unzip it where I chose.
    - Never clone, download or fork the public template itself (forks of public repos are public), and never make my copy public. Once it exists, check it is private (gh repo view --json visibility, or ask me to look on GitHub) and stop if it isn't.
 4. Connect my board tool to Claude Code in my new folder, using the tool's official MCP server. From inside my new folder, run claude mcp list first; if a connector for my board tool is already there, skip this step. Otherwise check the tool's current docs for the right command. For Notion it is usually: claude mcp add --transport http notion https://mcp.notion.com/mcp (local scope, the default). For ClickUp or Asana, follow docs/clickup-setup.md or docs/asana-setup.md in my new folder (Asana needs an MCP app registered first).
@@ -67,7 +69,7 @@ Set me up with the AI Business OS (https://github.com/Nick-Miller-Marketing/ai-b
 ## Quick start
 
 1. **Get the repo.** On GitHub, click "Use this template" and choose **Private** for your copy, because it will hold your business details. Don't use Fork (forks of public repos are public), and never switch your copy to Public later: that would publish its whole history. Then clone or download your copy and open the folder in Claude Code.
-2. **Set up your board.** On Notion, duplicate the ready-made [AI Business OS Notion template](https://nickmillermarketing.notion.site/AI-Business-OS-Notion-template-42ac345575b481a28f6ac632e7b50a87): the databases come linked, with a sample domain to show what good looks like. On ClickUp or Asana, skip this step: `/setup` builds the board for you (guides: [docs/clickup-setup.md](docs/clickup-setup.md), [docs/asana-setup.md](docs/asana-setup.md)).
+2. **Set up your board.** On Notion, duplicate the ready-made [AI Kanban OS Notion template](https://nickmillermarketing.notion.site/AI-Business-OS-Notion-template-42ac345575b481a28f6ac632e7b50a87): the databases come linked, with a sample domain to show what good looks like. On ClickUp or Asana, skip this step: `/setup` builds the board for you (guides: [docs/clickup-setup.md](docs/clickup-setup.md), [docs/asana-setup.md](docs/asana-setup.md)).
 3. **Connect Claude Code to the board** with the board's connector or MCP server. Most sign in through your browser and need no key. If a tool does need a key, keep it in `.env`, never in a committed file.
 4. **Fill in `AGENTS.md`.** Replace the `[placeholders]` with your name, business and board links. Or type `/setup`: Claude Code interviews you, then fills in `AGENTS.md`, your vision, your domains and a first epic with a few stories, and creates the domain folders (steps 4 and 5 in one go).
 5. **Add your first domain.** Ask Claude Code to "add a domain" (or type `/new-domain`). The skill interviews you and sets up the board card and folder.

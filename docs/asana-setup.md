@@ -1,6 +1,6 @@
 # Setting up with Asana
 
-> AI Business OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
+> AI Kanban OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
 
 This guide is for owners who run their work in Asana. Claude Code builds the whole board for you: you answer questions, it creates the goals, portfolios, projects, tasks and Context tables. You only do a few clicks by hand at the end.
 

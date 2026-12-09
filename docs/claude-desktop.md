@@ -1,6 +1,6 @@
 # Using the Claude desktop or web app
 
-> AI Business OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
+> AI Kanban OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
 
 Claude Code reads `AGENTS.md` from your folder on its own. The Claude desktop and web app don't, so chats there need the rules handed to them. Two copy-paste blocks do that: your preferences (every chat) and one set of project instructions per domain.
 
@@ -11,7 +11,7 @@ Replace the `[placeholders]` before you paste.
 In the Claude app, open **Settings > General** and paste this into the personal preferences box.
 
 ```text
-I run my business with the AI Business OS. My board ([Notion / Asana / ClickUp]) holds my vision, my domains with their definitions of success, and the epics and stories under them. The rules all my agents follow are in my AGENTS.md.
+I run my business with the AI Kanban OS. My board ([Notion / Asana / ClickUp]) holds my vision, my domains with their definitions of success, and the epics and stories under them. The rules all my agents follow are in my AGENTS.md.
 
 - Be friendly and concise. Skip filler. Explain your reasoning when it matters.
 - If you're unsure what I mean, ask, one question at a time.

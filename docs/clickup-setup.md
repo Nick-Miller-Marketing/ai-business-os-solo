@@ -1,6 +1,6 @@
 # Setting up with ClickUp
 
-> AI Business OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
+> AI Kanban OS (solo), created by Nick Miller, [Nick Miller Marketing](https://nickmillermarketing.com).
 
 This guide is for owners who run their work in ClickUp. Claude Code builds the whole board for you in one ClickUp Space: you answer questions, it creates the Folders, Lists, tasks and Docs. You don't build anything by hand.
 
