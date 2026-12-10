@@ -29,7 +29,7 @@ Rules:
 
 - Notes go in the page body, never only in a comment.
 - Notes go on stories and context pages only, never on a domain or epic page (see "Writing to the board" in `AGENTS.md`).
-- Don't change a status, and don't create a story or epic, without the owner's yes to that specific one. Suggest them in step 5 instead.
+- Don't create an epic or domain without the owner's yes to that specific one; suggest it in step 5 instead. Adding a story to To do is fine. Move a status only when the criteria in `AGENTS.md` ("Agents move the cards, against written criteria") are met: if a story's done-when is all met, move it to Done with a note listing each item and its proof; if not, say what's left.
 - If work this session doesn't match any story, list it in step 5 as a question.
 - If the board connector fails, reconnect it or tell the owner. Don't skip the notes.
 

@@ -94,7 +94,7 @@ Keep images, videos, PDFs and spreadsheets wherever you already store files, for
 - Decisions get logged on the board in your own words, the same turn you make them.
 - Notes live on stories and context pages only. Domain pages keep their definition of success and essentials; epic pages keep their outcome and link out to notes.
 - Story and context pages get trimmed at about 2,500 words. Old notes move, word for word, to archive pages. Facts that are still true stay put.
-- Statuses and new stories need your yes.
+- No sign-offs: agents move stories against written criteria (Ready: an epic, a clear done-when, a reason it helps the epic; Done: every done-when item met, with proof). New epics and domains need your yes.
 
 ## Licence
 

@@ -58,7 +58,7 @@ Take your time with the interview. You can skip any vision question and come bac
 | Portfolio "Domains" | Every domain's portfolio |
 | One portfolio per domain | The domain's epic projects, Infrastructure included |
 | Goal "<Domain>: <definition of success>" | The domain's definition of success, under the Vision goal, with the domain's portfolio linked as supporting work |
-| Project "<Domain> - <Epic>", in its domain's portfolio | One epic: board view with To do, Ready, Doing, Blocked, Done, and its definition of done in the description |
+| Project "<Domain> - <Epic>", in its domain's portfolio | One epic: board view with To do, Ready, In Progress, Blocked, Done, and its definition of done in the description |
 | One task per story, in To do | A short current-state block and the done-when |
 | Table "<Domain> - Context" (Knowledge > Tables) | One record per fact, with a Detail field and a Status field (Current or Archived) |
 
@@ -82,7 +82,7 @@ Asana won't let Claude Code do these, so setup lists them for you:
 ## After setup
 
 - Open your first story and start work on it. Setup gives you the link.
-- Move tasks through To do, Ready, Doing, Blocked and Done as work moves.
+- Your agent moves tasks through To do, Ready, In Progress, Blocked and Done when the criteria in `AGENTS.md` are met.
 - Add new facts as new records in the domain's Context table.
 - Close each working session with `end-session` in Claude Code, so notes land on the stories you worked on.
 

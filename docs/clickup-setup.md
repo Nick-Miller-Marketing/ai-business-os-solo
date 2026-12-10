@@ -40,7 +40,7 @@ Take your time with the interview. You can skip any vision question and come bac
 
 | ClickUp | Holds |
 | --- | --- |
-| Space statuses | to do, ready, doing, blocked, done |
+| Space statuses | to do, ready, in progress, blocked, done |
 | "Vision" Doc, at Space level | Your vision |
 | One Folder per domain | Everything for that domain, Infrastructure included |
 | "<Domain> - Context" Doc in each Folder | The domain's definition of success at the top, then one sub-page per fact |
@@ -57,7 +57,7 @@ A few things that look odd but are on purpose:
 ## After setup
 
 - Open your first story and start work on it. Setup gives you the link.
-- Move tasks through to do, ready, doing, blocked and done as work moves.
+- Your agent moves tasks through to do, ready, in progress, blocked and done when the criteria in `AGENTS.md` are met.
 - Add new facts as new sub-pages in the domain's Context Doc.
 - Close each working session with `end-session` in Claude Code, so notes land on the stories you worked on.
 
