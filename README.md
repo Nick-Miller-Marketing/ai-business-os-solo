@@ -56,7 +56,7 @@ Open Claude Code in an empty folder and paste this. It makes your own private co
 ```text
 Set me up with the AI Kanban OS (https://github.com/Nick-Miller-Marketing/ai-kanban-os-solo). Ask me one question at a time, and ask before you create anything or run a command that changes something.
 
-1. Ask whether this is for me alone (solo) or for a team. The team version isn't out yet, so if I say team, tell me that and offer the solo version.
+1. Ask whether this is for me alone (solo) or for a team. If I say team, stop and send me to the team version instead, which has its own setup prompt: https://github.com/Nick-Miller-Marketing/ai-kanban-os-team
 2. Ask which board tool I use: Notion, Asana or ClickUp. For Notion, tell me to duplicate the template first: https://nickmillermarketing.notion.site/AI-Business-OS-Notion-template-42ac345575b481a28f6ac632e7b50a87. For ClickUp, tell me /setup builds the board for me in a Space I pick, so I only need my workspace link. For Asana, tell me I need the Advanced plan or above (Asana's free trial starts on Advanced) and that /setup builds the board for me, so I only need my workspace link; /setup will also ask me for an Asana personal access token, which I save in a file myself, never in the chat. Either way, wait until I paste the link to MY OWN board or workspace, and keep it for step 5.
 3. Make my own PRIVATE copy of the repo from the template. Ask me for a name (suggest "business-os") and where to put it.
    - Best way: the GitHub CLI (gh). If it isn't installed or signed in, offer to walk me through installing it and running gh auth login. Then use: gh repo create <name> --private --template Nick-Miller-Marketing/ai-kanban-os-solo --clone.
